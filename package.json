@@ -1,0 +1,10 @@
+{
+  "name": "instagram-anonymous-api",
+  "version": "1.0.0",
+  "description": "Anonymous Instagram data access research: profile, posts, reels, comments, similar accounts, highlights. No login, no sessionid, no third-party APIs.",
+  "main": "index.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
